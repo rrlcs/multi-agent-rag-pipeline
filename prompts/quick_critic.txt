@@ -1,0 +1,8 @@
+Evaluate the answer quickly.
+
+Return ONLY:
+{
+  "score": float (0-1)
+}
+
+If answer is clearly correct → score >= 0.9

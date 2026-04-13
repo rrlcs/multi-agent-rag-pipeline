@@ -1,0 +1,14 @@
+[
+    {
+      "query": "Suggest budget hotels in Goa",
+      "expected": "budget hotels"
+    },
+    {
+      "query": "Best time to visit Goa",
+      "expected": "November to February"
+    },
+    {
+      "query": "Best time to visit Vrindavan",
+      "expected": "winter"
+    }
+  ]
